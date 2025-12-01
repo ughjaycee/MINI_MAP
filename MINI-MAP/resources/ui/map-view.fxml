@@ -1,0 +1,19 @@
+<VBox spacing="10" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.MapController">
+
+    <HBox spacing="10">
+        <Label text="Current Floor:"/>
+        <ChoiceBox fx:id="fromFloor" />
+        <Label text="Destination Floor:"/>
+        <ChoiceBox fx:id="toFloor" />
+    </HBox>
+
+    <StackPane fx:id="mapPane" style="-fx-border-color: black; -fx-background-color: lightgray;">
+        <ImageView fx:id="mapImage" fitWidth="800" preserveRatio="true"/>
+        <Canvas fx:id="canvas" width="800" height="500"/>
+    </StackPane>
+
+    <Label fx:id="distanceLabel" text="Distance: 0m"/>
+    <Button text="Reset" onAction="#resetMap"/>
+
+</VBox>
